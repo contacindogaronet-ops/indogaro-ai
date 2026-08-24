@@ -21,6 +21,18 @@ func main() {
 		{"api.telegram.org", 0.0},
 		{"github.com", 0.0},
 		{"google.com", 0.0},
+			{"ads.google.com", 1.0},
+		{"metrics.apple.com", 1.0},
+		{"tracker.facebook.com", 1.0},
+		{"telemetry.microsoft.com", 1.0},
+		{"adservice.google.com", 1.0},
+		{"app-measurement.com", 1.0},
+		{"api.telegram.org", 0.0},
+		{"github.com", 0.0},
+		{"google.com", 0.0},
+		{"termux.dev", 0.0},
+		{"golang.org", 0.0},
+		{"cloudflare.com", 0.0},
 	}
 
 	// Inisialisasi Otak Bayi
