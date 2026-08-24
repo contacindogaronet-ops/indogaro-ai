@@ -2,10 +2,8 @@ package main
 
 import (
 	"math"
-	"math/rand"
 	"os"
 	"strings"
-	"time"
 
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/log"
