@@ -77,7 +77,7 @@ func main() {
 	initLogger()
 
 	log.Info().Msg("🧠 Membangun Jaringan Saraf Tiruan dari Nol...")
-	brain := birthNewBrain()
+	brain := loadTrainedBrain()
 
 	log.Info().
 		Float64("w1", brain.Weights[0]).
